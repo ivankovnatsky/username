@@ -1,6 +1,9 @@
 default:
 	go build -o username .
 
+test:
+	go test ./...
+
 update-nix-config:
 	@set -euo pipefail; \
 	branch=$$(git rev-parse --abbrev-ref HEAD); \
